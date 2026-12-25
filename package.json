@@ -1,0 +1,23 @@
+{
+  "name": "tidebell-island-video",
+  "version": "1.0.0",
+  "description": "TypeScript + Remotion starter repository to render TIDEBELL ISLAND episodes to MP4 in GitHub Actions.",
+  "private": true,
+  "scripts": {
+    "start": "remotion studio",
+    "build": "remotion render TidebellEpisode out/tidebell-island.mp4",
+    "render:preview": "remotion render TidebellEpisode out/preview.mp4 --frames=0-149",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.220",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.220"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.1",
+    "@types/react-dom": "^18.3.1",
+    "typescript": "^5.6.3"
+  }
+}
